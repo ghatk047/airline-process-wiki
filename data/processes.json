@@ -672,7 +672,7 @@
           "input": "Validated SSIM ISR files",
           "output": "Submission receipt and coordinator acknowledgement",
           "kpi": "100% of ISRs acknowledged within 48 h of IATA deadline; no late submissions",
-          "pain_point": "Multiple national coordinators (e.g. Heathrow Airport Slots Ltd, DFW, CDG FAB) use non-standard portals alongside SCR, increasing coordination overhead",
+          "pain_point": "Multiple national coordinators (e.g. Heathrow Airport Slots Ltd, Alpha Airport, CDG FAB) use non-standard portals alongside SCR, increasing coordination overhead",
           "decision_point": "N",
           "exception": "N"
         },
@@ -8795,7 +8795,7 @@
           "name": "Receive and log corporate RFP in CRM",
           "role": "Corporate Account Manager",
           "system": "Salesforce CRM",
-          "input": "RFP document from corporate travel manager or TMC (BCD, Amex GBT, CWT)",
+          "input": "RFP document from corporate travel manager or TMC (Alpha TMC Partner, Alpha TMC, Alpha TMC Partner)",
           "output": "Logged account record with RFP details, TMC affiliation, and route footprint",
           "kpi": "RFP acknowledged within 2 business days; 100% of RFPs logged before pricing work begins",
           "pain_point": "RFPs arriving via TMC intermediaries create version-control conflicts when the corporate client also engages the airline directly, leading to duplicate records in Salesforce",
@@ -8870,7 +8870,7 @@
           "input": "Pricing proposal, client travel policy requirements, TMC contracting requirements",
           "output": "Negotiation log with revised terms, version-controlled counter-proposal",
           "kpi": "Negotiation cycle completed in \u22643 rounds; average cycle time \u226410 business days",
-          "pain_point": "TMC-represented clients (BCD, Amex GBT) frequently introduce non-standard contract clauses (guaranteed availability, cap-on-surcharges) outside the airline's standard ATPCO framework, requiring legal review that extends cycle time",
+          "pain_point": "TMC-represented clients (Alpha TMC Partner, Alpha TMC) frequently introduce non-standard contract clauses (guaranteed availability, cap-on-surcharges) outside the airline's standard ATPCO framework, requiring legal review that extends cycle time",
           "decision_point": "N",
           "exception": "N"
         },
@@ -11848,7 +11848,7 @@
           "input": "Market share data, OTA volume reports, channel performance benchmarks",
           "output": "OTA partnership shortlist with commercial rationale",
           "kpi": "OTA channel revenue contribution \u226525% of total passenger revenue",
-          "pain_point": "OTA market consolidation (Expedia/Booking.com duopoly) limits airline negotiating leverage on commission rates and parity terms",
+          "pain_point": "OTA market consolidation (Alpha OTA/Alpha OTA Partner duopoly) limits airline negotiating leverage on commission rates and parity terms",
           "decision_point": "N",
           "exception": "N"
         },
@@ -12004,7 +12004,7 @@
           "input": "OTA quarterly sales performance report, commission rate schedule, override tier thresholds from contract",
           "output": "Commission payment instruction processed; override incentive credit note issued",
           "kpi": "Commission payment accuracy \u226599.9%; override incentive payment within 30 days of quarter close",
-          "pain_point": "Manual commission calculation for multi-tier OTA override structures (base + volume override + market development funds) is error-prone; disputes with large OTAs (Expedia, Booking.com) over override eligibility can delay payments 60+ days and damage commercial relationships",
+          "pain_point": "Manual commission calculation for multi-tier OTA override structures (base + volume override + market development funds) is error-prone; disputes with large OTAs (Alpha OTA, Alpha OTA Partner) over override eligibility can delay payments 60+ days and damage commercial relationships",
           "decision_point": "Y",
           "exception": "Y"
         },
@@ -12050,7 +12050,7 @@
           "name": "Execute metasearch partner agreement & API onboarding",
           "role": "Distribution Partnerships Manager",
           "system": "NDC API Gateway",
-          "input": "Signed commercial agreement with metasearch partner (Google Flights, Kayak, Skyscanner)",
+          "input": "Signed commercial agreement with metasearch partner (Google Flights, Alpha Metasearch, Skyscanner)",
           "output": "API credentials, endpoint URLs, CPC rate card",
           "kpi": "Partner onboarding lead time \u226430 days from contract signature",
           "pain_point": "Each metasearch partner requires bespoke API configurations; NDC schema versioning mismatches between partners cause silent feed failures with no error surfaced to airline",
@@ -12077,7 +12077,7 @@
           "input": "Test feed response from metasearch sandbox environment",
           "output": "Validation report; go/no-go decision for production activation",
           "kpi": "Zero critical schema errors before go-live; feed round-trip response \u22642s (p95)",
-          "pain_point": "NDC 21.3 vs 17.2 schema incompatibility across metasearch partners; several comparison sites (Momondo, Kayak) accept only legacy EDIFACT/GDS feeds, forcing dual-channel maintenance",
+          "pain_point": "NDC 21.3 vs 17.2 schema incompatibility across metasearch partners; several comparison sites (Momondo, Alpha Metasearch) accept only legacy EDIFACT/GDS feeds, forcing dual-channel maintenance",
           "decision_point": "Y",
           "exception": "Y"
         },
@@ -12121,7 +12121,7 @@
           "step": "3.1",
           "name": "Define CPC bid strategy by route and market segment",
           "role": "Digital Marketing Manager",
-          "system": "Google Flights Hotel Ads Console / Kayak Partner Portal",
+          "system": "Google Flights Hotel Ads Console / Alpha Metasearch Partner Portal",
           "input": "Historical CTR data, route revenue targets from Amadeus NRM, seasonal demand forecast",
           "output": "CPC bid schedule per route, date range, and cabin class",
           "kpi": "Target CPC \u2264$0.45 domestic routes; \u2264$1.20 international routes",
@@ -12185,7 +12185,7 @@
           "input": "Click, impression, conversion, and revenue data from all metasearch partner APIs",
           "output": "Consolidated metasearch performance dashboard covering all partners",
           "kpi": "Data pipeline freshness \u22644 hours; dashboard availability \u226599.5%",
-          "pain_point": "Each metasearch partner (Google Flights, Kayak, Skyscanner, Momondo) exposes proprietary reporting APIs with incompatible schemas; ETL pipeline maintenance requires dedicated engineering resource",
+          "pain_point": "Each metasearch partner (Google Flights, Alpha Metasearch, Skyscanner, Momondo) exposes proprietary reporting APIs with incompatible schemas; ETL pipeline maintenance requires dedicated engineering resource",
           "decision_point": "N",
           "exception": "N"
         },
@@ -12571,7 +12571,7 @@
           "input": "NDC incentive tier schedule, agency booking volume data from Sabre PRISM",
           "output": "Signed NDC adoption agreements covering milestone targets and incentive conditions",
           "kpi": "NDC adoption agreements signed with agencies covering \u226540% of total indirect booking volume",
-          "pain_point": "Large TMCs (BCD Travel, CWT, Amex GBT) negotiate distribution terms as blocs; failure to reach agreement risks losing the entire managed travel segment, which may represent 25\u201335% of revenue on key business routes",
+          "pain_point": "Large TMCs (Alpha TMC Partner, Alpha TMC Partner, Alpha TMC) negotiate distribution terms as blocs; failure to reach agreement risks losing the entire managed travel segment, which may represent 25\u201335% of revenue on key business routes",
           "decision_point": "Y",
           "exception": "Y"
         },
@@ -12716,7 +12716,7 @@
           "input": "Assigned lead record; initial client discovery meeting notes",
           "output": "Salesforce opportunity with Stage = Discovery, estimated ARR, and travel policy details",
           "kpi": "Discovery-to-proposal cycle time \u22645 business days",
-          "pain_point": "Sales reps manually key in travel volume data from client spreadsheets; no API integration with SAP Concur or Egencia to import actual managed travel spend",
+          "pain_point": "Sales reps manually key in travel volume data from client spreadsheets; no API integration with SAP Concur or Alpha TMC to import actual managed travel spend",
           "decision_point": "N",
           "exception": "N"
         },
@@ -14946,7 +14946,7 @@
           "input": "Raw multi-source event streams from data lake",
           "output": "Standardised, deduplicated customer record set",
           "kpi": "Duplicate record rate \u22640.5% post-cleanse; address standardisation accuracy \u226597%",
-          "pain_point": "Passengers booking via third-party OTAs (Expedia, booking.com) often have name/email variations that resist standard matching rules, inflating duplicate counts",
+          "pain_point": "Passengers booking via third-party OTAs (Alpha OTA, alpha-ota-partner) often have name/email variations that resist standard matching rules, inflating duplicate counts",
           "decision_point": "N",
           "exception": "N"
         },
@@ -15886,7 +15886,7 @@
           "input": "Partner API specification, Comarch Loyalty webhook endpoints, test credentials",
           "output": "Certified REST/SOAP connector deployed in AWS API Gateway; sandbox test suite passing",
           "kpi": "API throughput \u2265 500 transactions per second; p99 latency \u2264 2 seconds",
-          "pain_point": "Car rental partners (e.g. Hertz, Enterprise) still expose legacy SOAP APIs; bridging SOAP-to-REST within AWS API Gateway adds development cycles and creates brittle transformation layers that break on partner schema updates",
+          "pain_point": "Car rental partners (e.g. Alpha, Enterprise) still expose legacy SOAP APIs; bridging SOAP-to-REST within AWS API Gateway adds development cycles and creates brittle transformation layers that break on partner schema updates",
           "decision_point": "N",
           "exception": "Y"
         },
@@ -15970,7 +15970,7 @@
           "input": "Weekly performance dashboard, partner SLA breach log, financial variance report",
           "output": "Formal performance improvement plan (PIP) issued to partner; 90-day remediation timeline logged in CRM",
           "kpi": "PIP issued within 10 business days of confirmed SLA breach; partner response received within 5 business days",
-          "pain_point": "SLA penalty clauses are often commercially difficult to enforce with major hotel chains (Marriott, Hilton) due to contractual carve-outs; legal escalation stalls programme improvements and damages long-term relationship",
+          "pain_point": "SLA penalty clauses are often commercially difficult to enforce with major hotel chains (Alpha, Alpha Hotel Group) due to contractual carve-outs; legal escalation stalls programme improvements and damages long-term relationship",
           "decision_point": "N",
           "exception": "Y"
         },
@@ -21286,7 +21286,7 @@
           "input": "Confirmed assignment record (flight, report time, gate, hotel/transport if applicable)",
           "output": "Push notification delivered to crew device; crew digital acknowledgment captured",
           "kpi": "Notification delivery \u22642 min of assignment; crew acknowledgment receipt rate \u226592% within 15 min",
-          "pain_point": "Notification failures when crew device is offline or app version is outdated; no guaranteed delivery SLA from mobile OS push services (APNs/FCM) \u2014 silent failures require fallback SMS or phone call",
+          "pain_point": "Notification failures when crew device is offline or app version is outdated; no guaranteed delivery SLA from mobile OS push services (APNs/Alpha TMC Partner) \u2014 silent failures require fallback SMS or phone call",
           "decision_point": "Y",
           "exception": "Y"
         },
@@ -28249,7 +28249,7 @@
           "step": "4.3",
           "name": "Arrange priority shipment to AOG station",
           "role": "MCC AOG Parts Coordinator",
-          "system": "AMOS + DHL / FedEx AOG courier portal",
+          "system": "AMOS + DHL / Alpha Parcel AOG courier portal",
           "input": "Parts sourced and ready for dispatch, RTA, nearest airport with scheduled freight service",
           "output": "AOG courier shipment booked, AWB number logged in AMOS, ETA confirmed to station",
           "kpi": "Shipment uplift confirmed < 3 hours of part readiness; ETA accuracy \u00b1 30 minutes for 90% of AOG shipments",
@@ -31291,7 +31291,7 @@
           "input": "Signed TA; union member roster from SAP SuccessFactors; voting eligibility rules",
           "output": "Ratification vote result (pass/fail with percentage); formal ratification notice to management",
           "kpi": "Voter turnout \u226560%; ratification threshold >50% of votes cast per union bylaws; result certified within 5 business days of vote close",
-          "pain_point": "Failed ratification votes (e.g. American Airlines pilot TA rejected in 2023 requiring renegotiation) delay implementation by 6\u201318 months, trigger stock price decline of 3\u20138%, and force management back to bargaining with a weakened position and increased union expectations",
+          "pain_point": "Failed ratification votes (e.g. Alpha Airline pilot TA rejected in 2023 requiring renegotiation) delay implementation by 6\u201318 months, trigger stock price decline of 3\u20138%, and force management back to bargaining with a weakened position and increased union expectations",
           "decision_point": "Y",
           "exception": "Y"
         },

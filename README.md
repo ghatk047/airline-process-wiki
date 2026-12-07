@@ -1,6 +1,6 @@
 # Airlines Process Wiki
 
-SAP Consulting - Airlines Process Wiki v1.0
+Airlines Process Wiki v1.0
 Live: https://ghatk047.github.io/airline-process-wiki/
 
 ## Complete

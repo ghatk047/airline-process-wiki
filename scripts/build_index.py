@@ -140,7 +140,7 @@ def build_home():
 <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#6b7280;margin-bottom:12px">L1 Domains</div>
 <div class="domain-grid">{"".join(cards)}</div>"""
 
-    html = page_shell("Airlines Process Wiki — SAP Consulting",
+    html = page_shell("Airlines Process Wiki",
                       "./", "./", build_sidebar(depth=0), main, "./")
     out = REPO_DIR / "index.html"
     out.write_text(html, encoding="utf-8")
