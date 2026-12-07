@@ -105,7 +105,7 @@ add_text(slide, stats,
          align=PP_ALIGN.CENTER)
 
 # Footer
-add_text(slide, "SAP Consulting · Airlines Vertical",
+add_text(slide, "Airlines Vertical",
          Inches(1), Inches(6.8), Inches(11.33), Inches(0.4),
          size=11, color=RGBColor(0x78, 0x90, 0x9C),
          align=PP_ALIGN.CENTER)
