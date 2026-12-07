@@ -1,6 +1,6 @@
 # Airlines Process Wiki
 
-A static, browsable wiki of airline business processes, written for SAP transformation / consulting work ("SAP Consulting - Airlines Process Wiki v1.0"). Every process is documented down to **L4 step level** (role, system, input, output, KPI, pain point, decision gate, exception flag) and has a BPMN-style flow diagram.
+A static, browsable wiki of airline business processes, written for SAP transformation / consulting work ("Airlines Process Wiki v1.0"). Every process is documented down to **L4 step level** (role, system, input, output, KPI, pain point, decision gate, exception flag) and has a BPMN-style flow diagram.
 
 **Live site:** https://ghatk047.github.io/airline-process-wiki/
 

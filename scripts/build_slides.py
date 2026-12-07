@@ -235,7 +235,7 @@ def generate_slides(proc):
 {slide_a_body}
   </div>
   <div class="slide-footer">
-    <span>Airlines Process Wiki · SAP Consulting</span>
+    <span>Airlines Process Wiki</span>
     <span>{l1} › {l2}</span>
   </div>
 </div>
@@ -276,7 +276,7 @@ def generate_slides(proc):
     </div>
   </div>
   <div class="slide-footer">
-    <span>Airlines Process Wiki · SAP Consulting</span>
+    <span>Airlines Process Wiki</span>
     <span>{l1} › {l2}</span>
   </div>
 </div>
@@ -294,7 +294,7 @@ def generate_slides(proc):
     </div>
   </div>
   <div class="slide-footer">
-    <span>Airlines Process Wiki · SAP Consulting</span>
+    <span>Airlines Process Wiki</span>
     <span>{l1} › {l2}</span>
   </div>
 </div>
